@@ -15,3 +15,7 @@ _apalache-out/
 .vscode
 **/.DS_Store
 **/*~
+
+# Makefile tools and build artifacts
+/.tools/
+/.build/
